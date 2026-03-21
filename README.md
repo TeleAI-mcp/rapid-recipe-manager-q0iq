@@ -1,2 +1,3 @@
-# rapid-recipe-manager-q0iq
-A recipe management application for modern development workflows
+# Rapid Recipe Manager Q0Iq
+
+A recipe management application for modern development workflows.
